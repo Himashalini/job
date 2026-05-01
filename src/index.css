@@ -1,0 +1,39 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global body styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fb;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Remove underline from links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Button default behavior */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Images should scale properly */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Input & textarea consistency */
+input,
+textarea {
+  font-family: inherit;
+  outline: none;
+}

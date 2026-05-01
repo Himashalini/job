@@ -1,0 +1,299 @@
+/* =========================================================
+   GLOBAL RESET
+   ========================================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6fa;
+  color: #1f2933;
+}
+
+/* =========================================================
+   ADMIN LAYOUT
+   ========================================================= */
+.admin {
+  display: flex;
+  min-height: calc(100vh - 100px); /* header + footer space */
+  gap: 18px;
+}
+
+/* =========================================================
+   SIDEBAR (NAVBAR)
+   ========================================================= */
+.admin nav {
+  width: 230px;
+  background: #1e293b;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color:white;
+  flex-shrink: 0;
+}
+
+/* Base link style */
+.admin nav a {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+/* ✅ FORCE NAVBAR TEXT ALWAYS WHITE */
+.admin nav a,
+.admin nav a:link,
+.admin nav a:visited,
+.admin nav a:hover,
+.admin nav a:active,
+.admin nav a:focus {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Hover background only (text stays white) */
+.admin nav a:hover {
+  background: #334155;
+}
+
+/* Sidebar button */
+.admin nav button {
+  margin-top: auto;
+  background: #ef4444;
+  border: none;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.admin nav button:hover {
+  background: #dc2626;
+}
+
+/* Optional: keyboard focus (accessibility) */
+.admin nav a:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* =========================================================
+   MAIN ADMIN CONTENT
+   ========================================================= */
+.admin > div {
+  flex: 1;
+  padding: 24px;
+  overflow: auto;
+  max-height: calc(100vh - 140px);
+}
+
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+.admin-dashboard h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.dash-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.dash-card h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.dash-card p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* =========================================================
+   FORMS
+   ========================================================= */
+form {
+  background: #fff;
+  padding: 22px;
+  border-radius: 10px;
+  max-width: 520px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+form h2 {
+  margin-bottom: 12px;
+}
+
+form input,
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+form button {
+  background: #2563eb;
+  color: #ffffff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+.admin-table tr:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/* =========================================================
+   ADMIN LOGIN
+   ========================================================= */
+.admin-login {
+  max-width: 360px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.admin-login h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.admin-login input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.admin-login button {
+  width: 100%;
+  background: #16a34a;
+  border: none;
+  padding: 10px;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 900px) {
+  .admin {
+    flex-direction: column;
+  }
+
+  .admin nav {
+    width: 100%;
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+  }
+
+  .admin nav a {
+    white-space: nowrap;
+  }
+
+  .admin nav button {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .admin nav {
+    padding: 12px;
+  }
+
+  .admin > div {
+    padding: 14px;
+    max-height: calc(100vh - 120px);
+  }
+
+  .dash-card h3 { font-size: 15px; }
+  .dash-card p { font-size: 13px; }
+}

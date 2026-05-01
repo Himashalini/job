@@ -1,0 +1,157 @@
+/* =========================================================
+   HEADER – ADMIN THEME STYLE
+========================================================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e293b;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header.header-open {
+  background: #1e293b;
+}
+
+/* =========================================================
+   LOGO
+========================================================= */
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #ffffff;          /* ✅ text color white */
+  font-size: 40px;
+  font-weight: 700;
+}
+
+/* ✅ Logo image with white border */
+.logo img {
+  height: 40px;
+  width: auto;
+  margin-right: 10px;
+  padding: 1px;
+  border-radius: 10px;
+  border: 2px solid #ffffff; /* ✅ white border */
+  background: transparent;
+}
+
+/* ✅ Make logo image appear white (works for dark logos) */
+.logo img {
+  filter: brightness(0) invert(1);
+}
+
+/* Hover */
+.logo a:hover {
+  color: #ffffff;
+}
+
+/* =========================================================
+   NAVIGATION (DESKTOP)
+========================================================= */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+.nav-link.active {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* =========================================================
+   MENU TOGGLE (MOBILE)
+========================================================= */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 24px;
+  height: 3px;
+  margin: 4px 0;
+  background: #e5e7eb;
+  border-radius: 2px;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.menu-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+@media (max-width: 600px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    background: #1e293b;
+    flex-direction: column;
+    padding: 12px;
+    display: none;
+    box-shadow: -4px 8px 24px rgba(0, 0, 0, 0.4);
+    border-radius: 10px 0 0 10px;
+  }
+
+  .nav.show {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 10px 12px;
+  }
+}
+
+/* =========================================================
+   ✅ HIDE LOGO TEXT WHEN NEEDED (MOBILE)
+========================================================= */
+@media (max-width: 480px) {
+  .logo span {
+    display: none; /* ✅ removes "Job & Deals" text */
+  }
+}
+
+/* =========================================================
+   SMALL DEVICES
+========================================================= */
+@media (max-width: 360px) {
+  .logo img {
+    height: 32px;
+  }
+}

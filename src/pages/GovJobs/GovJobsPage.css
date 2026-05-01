@@ -1,0 +1,104 @@
+/* =========================================================/* =================================================MENT JOBS PAGE (ISOLATED STYLES)
+   ========================================================= */
+
+.gov-jobs-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* PAGE TITLE */
+.gov-jobs-page h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* ================= GRID ================= */
+.gov-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ================= JOB CARD ================= */
+.gov-job-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* TITLE */
+.gov-job-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #1f2933;
+}
+
+/* TEXT */
+.gov-job-card p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* BUTTON */
+.gov-job-btn {
+  margin-top: auto;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 9px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.gov-job-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Mobile */
+@media (max-width: 600px) {
+  .gov-jobs-page {
+    padding: 12px;
+  }
+
+  .gov-jobs-page h2 {
+    font-size: 18px;
+  }
+
+  .gov-jobs-grid {
+    gap: 16px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+  .gov-job-card {
+    padding: 14px;
+  }
+
+  .gov-jobs-page h2 {
+    font-size: 16px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1400px) {
+  .gov-jobs-page {
+    max-width: 1400px;
+    padding: 28px;
+  }
+
+  .gov-jobs-grid {
+    gap: 24px;
+  }
+}

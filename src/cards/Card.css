@@ -1,0 +1,191 @@
+/* ===== CARD BASE (ALL SCREENS) ===== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  width: 100%;
+  max-width: 280px;
+  position: relative; /* ✅ REQUIRED */
+  overflow: hidden;   /* ✅ keeps form inside card */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.partner-btn {
+  display: block;
+  margin-top: 12px;
+  padding: 12px;
+  text-align: center;
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.partner-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Hover for desktop users */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16);
+}
+
+/* Card Image */
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Micro zoom for images (subtle, hardware-accelerated) */
+.card img,
+.image-slider .image-slider-img {
+  transition: transform 180ms ease, opacity 180ms ease;
+  will-change: transform, opacity;
+}
+.card:hover img,
+.image-slider .image-slider-img:hover,
+.image-slider .image-slider-img:focus {
+  transform: scale(1.04);
+}
+
+/* Text styles */
+.id {
+  font-size: 13px;
+  color: #666;
+  margin-top: 6px;
+}
+
+.company {
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.desc {
+  font-size: 14px;
+  margin: 8px 0;
+  color: #444;
+}
+
+/* Button inside card */
+.card button {
+  width: 50%;
+  padding: 12px;
+  margin-top: 5px;
+ align-items: center;
+ justify-content: center;
+  border-radius: 10px;
+  border: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  margin-left: 40px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Button interactions */
+.card button:hover {
+  background-color: #1e4fd6;
+}
+
+.card button:active {
+  transform: scale(0.97);
+}
+
+/* ===== TABLETS (≤1024px) ===== */
+@media (max-width: 1024px) {
+  .card {
+    max-width: 260px;
+  }
+
+  .desc {
+    font-size: 13.5px;
+  }
+
+  .card button {
+    font-size: 14px;
+  }
+}
+
+/* ===== MOBILE PHONES (≤600px) ===== */
+@media (max-width: 600px) {
+  .card {
+    max-width: 100%;
+    padding: 14px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  .card button {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+
+/* ===== VERY SMALL SCREENS (≤360px) ===== */
+@media (max-width: 360px) {
+  .card {
+    padding: 12px;
+  }
+
+  .desc {
+    font-size: 12.5px;
+  }
+
+  .card button {
+    font-size: 13px;
+    padding: 12px;
+  }
+}
+
+/* ===== LARGE SCREENS / TVs (≥1400px) ===== */
+@media (min-width: 1400px) {
+  .card {
+    max-width: 320px;
+  }
+
+  .desc {
+    font-size: 15px;
+  }
+
+  .card button {
+    font-size: 16px;
+  }
+}
+
+/* Make CTAs full-width and touch-friendly on mobile */
+@media (max-width: 600px) {
+  .card button,
+  .partner-btn {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding: 14px;
+    border-radius: 12px;
+  }
+}
+
+/* Partner badge (small, unobtrusive) */
+.partner-badge {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.08);
+  color: #2563eb;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 8px;
+}

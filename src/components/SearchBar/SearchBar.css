@@ -1,0 +1,63 @@
+/* ===== SEARCH INPUT BASE ===== */
+.search-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px 14px;
+  margin: 16px auto;
+  display: block;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  font-size: 16px;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus state (important for UX & accessibility) */
+.search-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Placeholder styling */
+.search-input::placeholder {
+  color: #888;
+  font-size: 14px;
+}
+
+/* ===== TABLETS (≤1024px) ===== */
+@media (max-width: 1024px) {
+  .search-input {
+    max-width: 380px;
+    font-size: 15px;
+  }
+}
+
+/* ===== MOBILE PHONES (≤600px) ===== */
+@media (max-width: 600px) {
+  .search-input {
+    max-width: 100%;
+    font-size: 14px;
+    padding: 12px;
+    margin: 12px auto;
+  }
+}
+
+/* ===== VERY SMALL SCREENS (≤360px) ===== */
+@media (max-width: 360px) {
+  .search-input {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+/* ===== LARGE SCREENS / TVs (≥1400px) ===== */
+@media (min-width: 1400px) {
+  .search-input {
+    max-width: 480px;
+    font-size: 17px;
+    padding: 14px 16px;
+  }
+}

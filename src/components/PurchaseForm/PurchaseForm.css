@@ -1,0 +1,210 @@
+/* =========================================================
+   PURCHASE FORM – CARD OVERLAY (ISOLATED)
+   ========================================================= */
+
+/* Overlay stays inside card */
+.pf-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  padding: 8px;
+}
+
+/* =========================================================
+   FORM CONTAINER
+   ========================================================= */
+
+.pf-card-form {
+  width: 100%;
+  max-width: 360px;          /* mobile + small desktop */
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.pf-card-form h4 {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 5px;
+  font-weight: 600;
+  color: #1f2933;
+}
+
+/* =========================================================
+   INPUTS & TEXTAREA
+   ========================================================= */
+
+.pf-card-form input,
+.pf-card-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Read-only product ID */
+.pf-card-form input[readonly] {
+  background: #f1f5f9;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+/* Mandatory visual cue */
+.pf-card-form input:required,
+.pf-card-form textarea:required {
+  border-left: 4px solid #2563eb;
+}
+
+/* Focus */
+.pf-card-form input:focus,
+.pf-card-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Invalid state */
+.pf-card-form input:invalid,
+.pf-card-form textarea:invalid {
+  border-color: #ef4444;
+}
+
+/* Valid state */
+.pf-card-form input:valid,
+.pf-card-form textarea:valid {
+  border-color: #22c55e;
+}
+
+/* Textarea specifics */
+.pf-card-form textarea {
+  resize: none;
+  min-height: 70px;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.pf-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pf-actions button {
+  flex: 1;
+  padding: 9px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+/* Cancel button */
+.pf-actions button[type="button"] {
+  background: #e5e7eb;
+  color: #1f2933;
+}
+
+.pf-actions button[type="button"]:hover {
+  background: #d1d5db;
+}
+
+/* Submit button */
+.pf-actions button[type="submit"] {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* Disabled submit */
+.pf-actions button[type="submit"]:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.pf-actions button[type="submit"]:not(:disabled):hover {
+  background: #1d4ed8;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+/* Tablet */
+@media (min-width: 768px) {
+  .pf-card-form {
+    max-width: 420px;
+    padding: 18px;
+  }
+
+  .pf-card-form input,
+  .pf-card-form textarea {
+    font-size: 15px;
+  }
+
+  .pf-actions button {
+    font-size: 15px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .pf-card-form {
+    max-width: 460px;
+  }
+}
+/* =========================================================
+   LABELS & HELPER TEXT (FOR QUANTITY, NAME, ETC.)
+   ========================================================= */
+
+.pf-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.pf-help-text {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: -6px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+/* =========================================================
+   QUANTITY INPUT – VISUAL IMPROVEMENT
+   ========================================================= */
+
+.pf-card-form input[type="number"] {
+  appearance: textfield;
+}
+
+.pf-card-form input[type="number"]::-webkit-inner-spin-button,
+.pf-card-form input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* =========================================================
+   OPTIONAL: ERROR TEXT (IF YOU ADD LATER)
+   ========================================================= */
+
+.pf-error-text {
+  font-size: 10px;
+  color: #ef4444;
+  margin-top: -6px;
+  margin-bottom: 6px;
+}

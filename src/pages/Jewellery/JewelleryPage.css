@@ -1,0 +1,120 @@
+/* =========================================================
+   JEWELLERY PAGE – FULLY ISOLATED STYLES
+   ========================================================= */
+
+/* PAGE CONTAINER */
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* PAGE TITLE */
+.page h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1f2933;
+}
+
+/* =========================================================
+   GRID FOR JEWELLERY CARDS (DIRECT BUY)
+   ========================================================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+/* EMPTY STATE */
+.page .grid > p {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 15px;
+  color: #555;
+}
+
+/* =========================================================
+   JEWELLERY CARD TWEAKS (SAFE)
+   ========================================================= */
+
+/* Ensure cards stretch nicely */
+.grid .card {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* Center action buttons inside jewellery cards */
+.grid .card button {
+  display: block;
+  margin: 12px auto 0;
+  text-align: center;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .page {
+    padding: 14px;
+  }
+
+  .page h2 {
+    font-size: 20px;
+  }
+
+  .grid {
+    gap: 18px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  .page {
+    padding: 12px;
+  }
+
+  .page h2 {
+    font-size: 18px;
+  }
+
+  .grid {
+    gap: 16px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 360px) {
+  .page {
+    padding: 10px;
+  }
+
+  .page h2 {
+    font-size: 16px;
+  }
+
+  .grid {
+    gap: 14px;
+  }
+}
+
+/* Large screens / TVs */
+@media (min-width: 1400px) {
+  .page {
+    padding: 24px;
+  }
+
+  .page h2 {
+    font-size: 24px;
+  }
+
+  .grid {
+    gap: 24px;
+  }
+}

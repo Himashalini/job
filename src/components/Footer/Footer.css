@@ -1,0 +1,106 @@
+/* =========================================================
+   PUBLIC FOOTER – ICON ONLY (ADMIN THEME)
+   ========================================================= */
+
+.footer {
+  background: #1e293b;        /* Admin sidebar color */
+  color: #e5e7eb;
+  padding: 28px 24px;
+  margin-top: auto;
+}
+
+/* ================= GRID LAYOUT ================= */
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* ================= SECTIONS ================= */
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+.footer-icons a[href^="mailto"] {
+  color: #38bdf8; /* soft blue for email */
+}
+/* ================= SECTION HEADINGS ================= */
+.footer-section h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+/* ================= ICON CONTAINER ================= */
+.footer-icons {
+  display: flex;
+  gap: 16px;
+}
+
+/* ================= ICON BASE ================= */
+.footer-icons a,
+.footer-icons a:visited {
+  font-size: 22px;
+  color: #cbd5e1;
+  transition: transform 0.2s ease, color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover effect */
+.footer-icons a:hover {
+  transform: scale(1.25);
+  color: #ffffff;
+}
+
+/* ================= BRAND ICON COLORS ================= */
+.footer-icons a[href*="instagram"] {
+  color: #e1306c;
+}
+
+.footer-icons a[href*="youtube"] {
+  color: #ff0000;
+}
+
+.footer-icons a[href*="whatsapp"],
+.footer-icons a[href*="wa.me"] {
+  color: #25d366;
+}
+
+/* ================= LEGAL TEXT ================= */
+.small {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+  justify-content: center;
+  line-height: 1.4;
+  margin-top: 1px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer {
+    padding: 2px 1px;
+  }
+
+  .footer-grid {
+    gap: 2px;
+  }
+}
